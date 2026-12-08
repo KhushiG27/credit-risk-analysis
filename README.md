@@ -12,7 +12,7 @@ I wanted to work on a real finance problem, so I picked credit risk — specific
 | Pandas | Data manipulation |
 | Matplotlib & Seaborn | Charts and plots |
 | SQLite | Business questions via SQL queries |
-| Power BI | Dashboard (work in progress) |
+| Power BI | Interactive dashboard (3 pages: Overview, Risk Analysis, Loan Performance) |
 
 ## Dataset
 - **Source:** Credit Risk Dataset (Kaggle)
@@ -52,8 +52,11 @@ I wrote 10 SQL queries to answer specific business questions:
 - Previous default history is one of the strongest predictors of future default
 - Medical and venture loans show the worst repayment rates by loan purpose
 
-## What's Next
-- Building a Power BI dashboard to visualize risk segments and loan performance interactively
+## Dashboard
+Built an interactive Power BI dashboard with 3 pages:
+- **Overview** — Total loans, default rate, avg interest rate, default by loan grade and home ownership
+- **Risk Analysis** — Default patterns by age, loan intent, and employment length
+- **Loan Performance** — Avg loan amount and interest rate by grade, loan intent distribution
 
 ## Author
 **Khushi Gupta** — Aspiring Data Analyst
