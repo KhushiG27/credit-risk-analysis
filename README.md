@@ -46,11 +46,13 @@ I wrote 10 SQL queries to answer specific business questions:
 10. What does each loan grade look like in terms of amount, rate and default?
 
 ## Key Findings
-- Grade G loans default at the highest rate — the risk clearly isn't being priced in enough
-- Customers with debt-to-income above 40% are significantly more likely to default
-- Renters default more consistently than mortgage holders across all income levels
-- Previous default history is one of the strongest predictors of future default
-- Medical and venture loans show the worst repayment rates by loan purpose
+
+- Grade G loans default at 98.44% vs 9.96% for Grade A — the risk gap is massive
+- Borrowers with debt-to-income above 40% default at 74.17%
+- Debt consolidation loans have the highest default rate at 28.59%, followed by medical at 26.70%
+- Borrowers with a previous default have a default rate of 37.8% vs 18.4% without
+- Renters default at 31.57% vs 12.57% for mortgage holders
+
 
 ## Dashboard
 Built an interactive Power BI dashboard with 3 pages:
