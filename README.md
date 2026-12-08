@@ -30,14 +30,14 @@ I wanted to work on a real finance problem, so I picked credit risk — specific
 - Looked at default rates across loan grades, home ownership types, and loan purposes
 - Plotted income and loan amount distributions
 - Built a correlation heatmap to find relationships between numerical features
-- Analyzed how interest rate and debt-to-income ratio relate to default risk
+- Analyzed how interest rate and loan-to-income ratio relate to default risk
 
 ### SQL Analysis
 I wrote 10 SQL queries to answer specific business questions:
 1. Which loan grades have the highest default rates?
 2. Do high income earners default less?
 3. Which loan purpose has the worst repayment rate?
-4. How does debt-to-income ratio affect defaults?
+4. How does loan-to-income ratio affect defaults?
 5. What is the average interest rate for defaulted vs non-defaulted loans?
 6. How does home ownership affect default risk?
 7. Which employment length group defaults the most?
@@ -47,8 +47,8 @@ I wrote 10 SQL queries to answer specific business questions:
 
 ## Key Findings
 
-- Grade G loans default at 98.44% vs 9.96% for Grade A — the risk gap is massive
-- Borrowers with debt-to-income above 40% default at 74.17%
+- Grade G loans default at 98.44% (63 out of 64 loans) vs 9.96% for Grade A
+- Borrowers with loan-to-income above 40% default at 74.17%
 - Debt consolidation loans have the highest default rate at 28.59%, followed by medical at 26.70%
 - Borrowers with a previous default have a default rate of 37.8% vs 18.4% without
 - Renters default at 31.57% vs 12.57% for mortgage holders
